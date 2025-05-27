@@ -1,5 +1,6 @@
 # Zona inversa:
-<img width="959" alt="zona inversa" src="https://github.com/user-attachments/assets/57edfbf3-38b0-4609-953a-6254eb1b0c99" />
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/795285ca-4448-4ab2-8255-ba8318412777" />
+(Foto actualizada, ya que en el video no se había agregado www.midominio.com como zona inversa)
 
 # Zona directa:
 <img width="959" alt="zona directa" src="https://github.com/user-attachments/assets/3996ad3e-c822-4632-8cb5-503012de3356" />
