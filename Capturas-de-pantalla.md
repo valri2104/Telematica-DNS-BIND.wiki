@@ -7,6 +7,7 @@
 
 # Funcionamiento para zona inversa:
 <img width="478" alt="image" src="https://github.com/user-attachments/assets/a6994c1c-15c9-47a6-b780-0f059a0153d8" />
+
 (Foto actualizada, ya que en el video no se había agregado www.midominio.com como zona inversa)
 
 # Funcionamiento para zona directa:
